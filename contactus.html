@@ -26,28 +26,13 @@
     <link rel="stylesheet" href="css/style.css?v=11" />
     
     <style>
-    .fade-in {
-  animation: fadeIn 0.6s ease forwards;
-}
-@keyframes fadeIn {
-  0% { opacity: 0; transform: translateY(10px); }
-  100% { opacity: 1; transform: translateY(0); }
-}
-
-
-      /* Cleaned Contact Form Specific Styles */
-      .contact-form-container { max-width: 600px; margin: 40px auto; padding: 30px; background: #fff; border-radius: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); border: 1px solid #eef2f6; } 
-      .form-group { margin-bottom: 20px; text-align: left; }
-      .form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: #0b2c4a; } 
-      .form-control { width: 100%; padding: 12px 16px; border: 1px solid #e2e8f0; border-radius: 12px; font-family: 'Inter', sans-serif; transition: border-color 0.2s; } 
-      .form-control:focus { outline: none; border-color: #00a8ff; }
-      textarea.form-control { height: 120px; resize: vertical; }
-      
-      /* Toast Message Styles */
-      #toast { visibility: hidden; min-width: 250px; background-color: #0b2c4a; color: #fff; text-align: center; border-radius: 12px; padding: 16px; position: fixed; z-index: 10000; bottom: 30px; left: 50%; transform: translateX(-50%); font-weight: 500; } 
-      #toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
-      @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
-      @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+      .fade-in {
+        animation: fadeIn 0.6s ease forwards;
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
     </style>
   <script type="application/ld+json">
 {
@@ -183,7 +168,7 @@
 
         <div class="nav-links" id="nav-links">
           <a href="index.html#home" class="nav-link-pill">Home</a>
-          <a href="about.html" class="nav-link-pill">About</a>
+          <a href="about.html" class="nav-link-pill">About Us</a>
           <div class="nav-dropdown">
             <button type="button" class="dropdown-toggle nav-link-pill" aria-haspopup="true" aria-expanded="false">
               Services
@@ -201,7 +186,7 @@
           <a href="blogs/index.html" class="nav-link-pill">Article & Blogs</a>
           <a href="clients.html" class="nav-link-pill">Our Clients</a>
           <li class="menu-item"><a href="tools/index.html" class="nav-link-pill menu-anchor">Tools</a></li>
-          <a href="contactus.html" class="nav-link-pill active">Contact</a>
+          <a href="contactus.html" class="nav-link-pill active">Contact Us</a>
           <a href="contactus.html" class="nav-cta-pill nav-cta-mobile">
             <span>Get a Free Consultation</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -228,252 +213,423 @@
       </div>
 
       <div class="contact-container">
-        <!-- Left Column: Madhubani Art -->
-        <div class="contact-graphic-left">
-          <div class="madhubani-frame">
-            <div class="madhubani-inner-canvas">
-              <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Madhubani Folk Art Illustration of Sun, Lotus and Twin Fish of Mithila" role="img">
-                <defs>
-                  <radialGradient id="paperGlow" cx="50%" cy="50%" r="65%">
-                    <stop offset="0%" stop-color="#fffdf8"/>
-                    <stop offset="70%" stop-color="#fdf6e7"/>
-                    <stop offset="100%" stop-color="#f5e7c8"/>
-                  </radialGradient>
-                </defs>
+        <!-- Quick Contact Cards & 4-Step Interactive Enquiry Wizard -->
+        <section class="contact-wizard-section" aria-label="Project Enquiry Wizard">
+          <div class="quick-contact-grid">
+            <a href="tel:+918252702699" class="qc-card">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>Call Us</span>
+            </a>
+            <a href="mailto:vyomarctechnologies@gmail.com" class="qc-card">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>Email Us</span>
+            </a>
+            <a href="https://wa.me/918252702699" target="_blank" rel="noopener noreferrer" class="qc-card qc-card-wa">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
 
-                <!-- Canvas Background -->
-                <rect x="0" y="0" width="500" height="500" rx="16" fill="url(#paperGlow)"/>
-
-                <!-- ==================== MADHUBANI GEOMETRIC BORDER ==================== -->
-                <rect x="18" y="18" width="464" height="464" rx="10" fill="none" stroke="#0a192f" stroke-width="4"/>
-                <rect x="26" y="26" width="448" height="448" rx="8" fill="none" stroke="#B22222" stroke-width="3"/>
-                <rect x="36" y="36" width="428" height="428" rx="6" fill="none" stroke="#0a192f" stroke-width="2"/>
-
-                <!-- Top & Bottom Triangular Chevrons (Katchni pattern) -->
-                <path d="M 36,36 L 46,26 L 56,36 L 66,26 L 76,36 L 86,26 L 96,36 L 106,26 L 116,36 L 126,26 L 136,36 L 146,26 L 156,36 L 166,26 L 176,36 L 186,26 L 196,36 L 206,26 L 216,36 L 226,26 L 236,36 L 246,26 L 256,36 L 266,26 L 276,36 L 286,26 L 296,36 L 306,26 L 316,36 L 326,26 L 336,36 L 346,26 L 356,36 L 366,26 L 376,36 L 386,26 L 396,36 L 406,26 L 416,36 L 426,26 L 436,36 L 446,26 L 456,36 L 464,36" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                <path d="M 36,464 L 46,474 L 56,464 L 66,474 L 76,464 L 86,474 L 96,464 L 106,474 L 116,464 L 126,474 L 136,464 L 146,474 L 156,464 L 166,474 L 176,464 L 186,474 L 196,464 L 206,474 L 216,464 L 226,474 L 236,464 L 246,474 L 256,464 L 266,474 L 276,464 L 286,474 L 296,464 L 306,474 L 316,464 L 326,474 L 336,464 L 346,474 L 356,464 L 366,474 L 376,464 L 386,474 L 396,464 L 406,474 L 416,464 L 426,474 L 436,464 L 446,474 L 456,464 L 464,464" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-
-                <!-- Left & Right Border Sawtooth -->
-                <path d="M 26,46 L 36,56 L 26,66 L 36,76 L 26,86 L 36,96 L 26,106 L 36,116 L 26,126 L 36,136 L 26,146 L 36,156 L 26,166 L 36,176 L 26,186 L 36,196 L 26,206 L 36,216 L 26,226 L 36,236 L 26,246 L 36,256 L 26,266 L 36,276 L 26,286 L 36,296 L 26,306 L 36,316 L 26,326 L 36,336 L 26,346 L 36,356 L 26,366 L 36,376 L 26,386 L 36,396 L 26,406 L 36,416 L 26,426 L 36,436 L 26,446 L 36,456" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
-                <path d="M 474,46 L 464,56 L 474,66 L 464,76 L 474,86 L 464,96 L 474,106 L 464,116 L 474,126 L 464,136 L 474,146 L 464,156 L 474,166 L 464,176 L 474,186 L 464,196 L 474,206 L 464,216 L 474,226 L 464,236 L 474,246 L 464,256 L 474,266 L 464,276 L 474,286 L 464,296 L 474,306 L 464,316 L 474,326 L 464,336 L 474,346 L 464,356 L 474,366 L 464,376 L 474,386 L 464,396 L 474,406 L 464,416 L 474,426 L 464,436 L 474,446 L 464,456" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
-
-                <!-- Four Corner Floral Accents -->
-                <g transform="translate(56, 56)">
-                  <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
-                </g>
-                <g transform="translate(444, 56)">
-                  <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
-                </g>
-                <g transform="translate(56, 444)">
-                  <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
-                </g>
-                <g transform="translate(444, 444)">
-                  <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
-                </g>
-
-                <!-- ==================== CENTRAL SUN (SURYA DEVA) ==================== -->
-                <g id="madhubani-sun" transform="translate(250, 140)">
-                  <g stroke="#0a192f" stroke-width="1.5">
-                    <path d="M 0,-62 Q 8,-78 0,-92 Q -8,-78 0,-62 Z" fill="#B22222"/>
-                    <path d="M 24,-57 Q 38,-70 35,-85 Q 24,-74 24,-57 Z" fill="#FFD700"/>
-                    <path d="M 44,-44 Q 65,-51 65,-65 Q 50,-58 44,-44 Z" fill="#B22222"/>
-                    <path d="M 57,-24 Q 78,-26 85,-35 Q 70,-38 57,-24 Z" fill="#FFD700"/>
-                    <path d="M 62,0 Q 78,8 92,0 Q 78,-8 62,0 Z" fill="#B22222"/>
-                    <path d="M 57,24 Q 70,38 85,35 Q 74,24 57,24 Z" fill="#FFD700"/>
-                    <path d="M 44,44 Q 51,65 65,65 Q 58,50 44,44 Z" fill="#B22222"/>
-                    <path d="M 24,57 Q 26,78 35,85 Q 38,70 24,57 Z" fill="#FFD700"/>
-                    <path d="M 0,62 Q -8,78 0,92 Q 8,78 0,62 Z" fill="#B22222"/>
-                    <path d="M -24,57 Q -38,70 -35,85 Q -24,74 -24,57 Z" fill="#FFD700"/>
-                    <path d="M -44,44 Q -65,51 -65,65 Q -50,58 -44,44 Z" fill="#B22222"/>
-                    <path d="M -57,24 Q -78,26 -85,35 Q -70,38 -57,24 Z" fill="#FFD700"/>
-                    <path d="M -62,0 Q -78,-8 -92,0 Q -78,8 -62,0 Z" fill="#B22222"/>
-                    <path d="M -57,-24 Q -70,-38 -85,-35 Q -74,-24 -57,-24 Z" fill="#FFD700"/>
-                    <path d="M -44,-44 Q -51,-65 -65,-65 Q -58,-50 -44,-44 Z" fill="#B22222"/>
-                    <path d="M -24,-57 Q -26,-78 -35,-85 Q -38,-70 -24,-57 Z" fill="#FFD700"/>
-                  </g>
-
-                  <circle cx="0" cy="0" r="60" fill="#FFD700" stroke="#0a192f" stroke-width="2.5"/>
-                  <circle cx="0" cy="0" r="54" fill="none" stroke="#B22222" stroke-width="2" stroke-dasharray="4,3"/>
-                  <circle cx="0" cy="0" r="48" fill="#fffdf8" stroke="#0a192f" stroke-width="2"/>
-
-                  <!-- Forehead Tilak -->
-                  <path d="M 0,-40 L 4,-24 L -4,-24 Z" fill="#B22222" stroke="#0a192f" stroke-width="1"/>
-                  <circle cx="0" cy="-20" r="3.5" fill="#B22222"/>
-                  <circle cx="0" cy="-20" r="1.5" fill="#FFD700"/>
-
-                  <!-- Left Almond Eye -->
-                  <path d="M -28,-10 Q -15,-20 -2,-10 Q -15,-1 -28,-10 Z" fill="#ffffff" stroke="#0a192f" stroke-width="1.8"/>
-                  <circle cx="-15" cy="-10" r="4.5" fill="#000080"/>
-                  <circle cx="-16" cy="-11" r="1.5" fill="#ffffff"/>
-                  <path d="M -30,-15 Q -15,-24 0,-15" fill="none" stroke="#0a192f" stroke-width="1.5"/>
-
-                  <!-- Right Almond Eye -->
-                  <path d="M 2,-10 Q 15,-20 28,-10 Q 15,-1 2,-10 Z" fill="#ffffff" stroke="#0a192f" stroke-width="1.8"/>
-                  <circle cx="15" cy="-10" r="4.5" fill="#000080"/>
-                  <circle cx="14" cy="-11" r="1.5" fill="#ffffff"/>
-                  <path d="M 0,-15 Q 15,-24 30,-15" fill="none" stroke="#0a192f" stroke-width="1.5"/>
-
-                  <!-- Nose & Traditional Nath -->
-                  <path d="M 0,-16 L 2,4 L -4,8 L 4,8" fill="none" stroke="#0a192f" stroke-width="1.8" stroke-linecap="round"/>
-                  <circle cx="6" cy="8" r="4" fill="none" stroke="#B22222" stroke-width="1.2"/>
-                  <circle cx="8" cy="11" r="1.5" fill="#FFD700"/>
-
-                  <!-- Lips -->
-                  <path d="M -12,20 Q 0,28 12,20 Q 0,22 -12,20 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.2"/>
-                  <circle cx="-28" cy="10" r="2" fill="#B22222"/>
-                  <circle cx="-32" cy="14" r="1.5" fill="#FFD700"/>
-                  <circle cx="28" cy="10" r="2" fill="#B22222"/>
-                  <circle cx="32" cy="14" r="1.5" fill="#FFD700"/>
-                </g>
-
-                <!-- ==================== TWIN SACRED FISHES (MATSYA) ==================== -->
-                <!-- Left Fish -->
-                <g id="madhubani-fish-left" transform="translate(145, 305) rotate(25)">
-                  <path d="M -90,0 Q -40,-45 40,-35 Q 85,-20 95,0 Q 85,20 40,35 Q -40,45 -90,0 Z" fill="#000080" stroke="#0a192f" stroke-width="2.5"/>
-                  <path d="M -90,0 Q -40,45 40,35 Q 85,20 95,0 Q 40,10 -90,0 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M -10,-40 Q 20,-65 50,-35 Q 20,-38 -10,-40 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,-42 L 30,-48 M 10,-40 L 40,-44" stroke="#0a192f" stroke-width="1.2"/>
-                  <path d="M -10,40 Q 20,65 50,35 Q 20,38 -10,40 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,42 L 30,48 M 10,40 L 40,44" stroke="#0a192f" stroke-width="1.2"/>
-                  <path d="M 85,-10 Q 125,-40 145,-15 Q 120,0 95,0 Q 120,0 145,15 Q 125,40 85,10 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M 95,0 L 140,-12 M 95,0 L 140,12 M 95,0 L 142,0" stroke="#B22222" stroke-width="1.5"/>
-                  <g stroke="#FFD700" stroke-width="1.8" fill="none">
-                    <path d="M -30,-25 Q -15,0 -30,25"/>
-                    <path d="M -15,-30 Q 0,0 -15,30"/>
-                    <path d="M 0,-32 Q 15,0 0,32"/>
-                    <path d="M 15,-30 Q 30,0 15,30"/>
-                    <path d="M 30,-25 Q 45,0 30,25"/>
-                    <path d="M 45,-18 Q 60,0 45,18"/>
-                  </g>
-                  <path d="M -50,-25 Q -35,0 -50,25" fill="none" stroke="#FFD700" stroke-width="2.5"/>
-                  <path d="M -55,-22 Q -40,0 -55,22" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-                  <circle cx="-68" cy="-5" r="9" fill="#ffffff" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="-68" cy="-5" r="5" fill="#0a192f"/>
-                  <circle cx="-70" cy="-6" r="1.5" fill="#ffffff"/>
-                  <path d="M -80,-10 Q -68,-18 -56,-10" fill="none" stroke="#FFD700" stroke-width="1.5"/>
-                  <path d="M -90,0 L -98,-3 M -90,0 L -98,3" stroke="#0a192f" stroke-width="2" stroke-linecap="round"/>
-                </g>
-
-                <!-- Right Fish -->
-                <g id="madhubani-fish-right" transform="translate(355, 305) scale(-1, 1) rotate(25)">
-                  <path d="M -90,0 Q -40,-45 40,-35 Q 85,-20 95,0 Q 85,20 40,35 Q -40,45 -90,0 Z" fill="#228B22" stroke="#0a192f" stroke-width="2.5"/>
-                  <path d="M -90,0 Q -40,45 40,35 Q 85,20 95,0 Q 40,10 -90,0 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M -10,-40 Q 20,-65 50,-35 Q 20,-38 -10,-40 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,-42 L 30,-48 M 10,-40 L 40,-44" stroke="#0a192f" stroke-width="1.2"/>
-                  <path d="M -10,40 Q 20,65 50,35 Q 20,38 -10,40 Z" fill="#000080" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,42 L 30,48 M 10,40 L 40,44" stroke="#0a192f" stroke-width="1.2"/>
-                  <path d="M 85,-10 Q 125,-40 145,-15 Q 120,0 95,0 Q 120,0 145,15 Q 125,40 85,10 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M 95,0 L 140,-12 M 95,0 L 140,12 M 95,0 L 142,0" stroke="#FFD700" stroke-width="1.5"/>
-                  <g stroke="#ffffff" stroke-width="1.8" fill="none">
-                    <path d="M -30,-25 Q -15,0 -30,25"/>
-                    <path d="M -15,-30 Q 0,0 -15,30"/>
-                    <path d="M 0,-32 Q 15,0 0,32"/>
-                    <path d="M 15,-30 Q 30,0 15,30"/>
-                    <path d="M 30,-25 Q 45,0 30,25"/>
-                    <path d="M 45,-18 Q 60,0 45,18"/>
-                  </g>
-                  <path d="M -50,-25 Q -35,0 -50,25" fill="none" stroke="#FFD700" stroke-width="2.5"/>
-                  <path d="M -55,-22 Q -40,0 -55,22" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-                  <circle cx="-68" cy="-5" r="9" fill="#ffffff" stroke="#0a192f" stroke-width="2"/>
-                  <circle cx="-68" cy="-5" r="5" fill="#0a192f"/>
-                  <circle cx="-70" cy="-6" r="1.5" fill="#ffffff"/>
-                  <path d="M -80,-10 Q -68,-18 -56,-10" fill="none" stroke="#FFD700" stroke-width="1.5"/>
-                  <path d="M -90,0 L -98,-3 M -90,0 L -98,3" stroke="#0a192f" stroke-width="2" stroke-linecap="round"/>
-                </g>
-
-                <!-- ==================== BLOOMING LOTUS (KAMAL) ==================== -->
-                <g id="madhubani-lotus" transform="translate(250, 395)">
-                  <path d="M -160,35 Q -120,25 -80,35 Q -40,45 0,35 Q 40,25 80,35 Q 120,45 160,35" fill="none" stroke="#000080" stroke-width="2.5"/>
-                  <path d="M -140,45 Q -100,35 -60,45 Q -20,55 20,45 Q 60,35 100,45 Q 140,55 180,45" fill="none" stroke="#228B22" stroke-width="2"/>
-                  <path d="M 0,20 Q -60,40 -110,15 Q -125,-5 -95,-10 Q -50,5 0,20 Z" fill="#228B22" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M 0,20 Q 60,40 110,15 Q 125,-5 95,-10 Q 50,5 0,20 Z" fill="#228B22" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M -50,15 Q -80,10 -100,0 M -40,18 Q -70,22 -95,12" stroke="#FFD700" stroke-width="1.2"/>
-                  <path d="M 50,15 Q 80,10 100,0 M 40,18 Q 70,22 95,12" stroke="#FFD700" stroke-width="1.2"/>
-                  <path d="M -70,10 Q -95,-40 -50,-65 Q -30,-40 0,15 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M 70,10 Q 95,-40 50,-65 Q 30,-40 0,15 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M -50,-55 Q -38,-30 -15,10 M 50,-55 Q 38,-30 15,10" stroke="#FFD700" stroke-width="1.5"/>
-                  <path d="M -45,15 Q -60,-55 -25,-80 Q -5,-45 0,18 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M 45,15 Q 60,-55 25,-80 Q 5,-45 0,18 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
-                  <path d="M -25,-70 Q -15,-35 0,15 M 25,-70 Q 15,-35 0,15" stroke="#B22222" stroke-width="1.5"/>
-                  <path d="M 0,20 Q -25,-40 0,-95 Q 25,-40 0,20 Z" fill="#B22222" stroke="#0a192f" stroke-width="2.2"/>
-                  <path d="M 0,15 Q -12,-35 0,-85 Q 12,-35 0,15 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
-                  <path d="M 0,-75 L 0,10" stroke="#B22222" stroke-width="1.5"/>
-                  <circle cx="0" cy="-95" r="3.5" fill="#FFD700" stroke="#0a192f" stroke-width="1.2"/>
-                </g>
-              </svg>
+          <div class="wizard-card" id="contact-wizard">
+            <div class="wizard-progress-track" role="progressbar" aria-valuemin="25" aria-valuemax="100" aria-valuenow="25" aria-label="Enquiry Progress">
+              <div class="wizard-progress-fill" id="wizard-progress-fill" style="width: 25%;"></div>
             </div>
-            <div class="madhubani-caption">
-              <span class="madhubani-badge">Mithila Folk Heritage</span>
-              <p class="madhubani-title">Sacred Sun &amp; Twin Fish • Roots of Bihar</p>
+
+            <div class="wizard-card-body">
+              <div class="wizard-step-meta">
+                <span class="wizard-step-count" id="wizard-step-count">Step 1 of 4</span>
+                <span class="wizard-step-label" id="wizard-step-label">Service</span>
+              </div>
+
+              <!-- Step 1: Service Selection -->
+              <div class="wizard-step is-active" data-step="1">
+                <h2 class="wizard-heading">What service are you looking for?</h2>
+                <p class="wizard-subtext">Select the solution you want to build with VYOMARC.</p>
+
+                <div class="wizard-pills-grid wizard-service-grid" role="radiogroup" aria-label="Service Selection">
+                  <button type="button" class="wizard-pill wizard-service-pill" data-service="Custom Website" aria-checked="false" role="radio">
+                    <span class="pill-text">Custom Website</span>
+                    <span class="pill-check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-service-pill" data-service="Custom Android Application" aria-checked="false" role="radio">
+                    <span class="pill-text">Custom Android Application</span>
+                    <span class="pill-check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-service-pill" data-service="Progressive Web App (PWA)" aria-checked="false" role="radio">
+                    <span class="pill-text">Progressive Web App (PWA)</span>
+                    <span class="pill-check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-service-pill" data-service="Offline Billing Software" aria-checked="false" role="radio">
+                    <span class="pill-text">Offline Billing Software</span>
+                    <span class="pill-check" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </span>
+                  </button>
+
+                  <button type="button" class="wizard-pill wizard-pill-disabled" disabled aria-disabled="true">
+                    <span class="pill-text">CRM Software</span>
+                    <span class="pill-badge">Coming Soon</span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-pill-disabled" disabled aria-disabled="true">
+                    <span class="pill-text">Management Software</span>
+                    <span class="pill-badge">Coming Soon</span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-pill-disabled" disabled aria-disabled="true">
+                    <span class="pill-text">Inventory Software</span>
+                    <span class="pill-badge">Coming Soon</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: Business Type Selection -->
+              <div class="wizard-step" data-step="2" hidden>
+                <h2 class="wizard-heading">What type of business do you run?</h2>
+                <p class="wizard-subtext">This helps us tailor the right architecture for your industry.</p>
+
+                <div class="wizard-pills-grid wizard-business-grid" role="radiogroup" aria-label="Business Type Selection">
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="School" aria-checked="false" role="radio">
+                    <span class="pill-text">School</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Coaching Institute" aria-checked="false" role="radio">
+                    <span class="pill-text">Coaching Institute</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Restaurant / Cafe" aria-checked="false" role="radio">
+                    <span class="pill-text">Restaurant / Cafe</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Hospital" aria-checked="false" role="radio">
+                    <span class="pill-text">Hospital</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Clinic / Doctor" aria-checked="false" role="radio">
+                    <span class="pill-text">Clinic / Doctor</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Startup" aria-checked="false" role="radio">
+                    <span class="pill-text">Startup</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Gym &amp; Fitness" aria-checked="false" role="radio">
+                    <span class="pill-text">Gym &amp; Fitness</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Agency" aria-checked="false" role="radio">
+                    <span class="pill-text">Agency</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Mall / Showroom" aria-checked="false" role="radio">
+                    <span class="pill-text">Mall / Showroom</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Grocery Store" aria-checked="false" role="radio">
+                    <span class="pill-text">Grocery Store</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Supermarket" aria-checked="false" role="radio">
+                    <span class="pill-text">Supermarket</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                  <button type="button" class="wizard-pill wizard-business-pill" data-business="Hotel / Marriage Hall" aria-checked="false" role="radio">
+                    <span class="pill-text">Hotel / Marriage Hall</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+                </div>
+
+                <div class="wizard-fallback-wrap">
+                  <button type="button" class="wizard-pill wizard-business-pill wizard-fallback-pill" id="wizard-custom-business-btn" data-business="__custom__" aria-checked="false" role="radio">
+                    <span class="pill-text">Didn't find your business type here?</span>
+                    <span class="pill-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+                  </button>
+
+                  <div class="wizard-custom-input-wrap" id="wizard-custom-business-wrap" hidden>
+                    <label for="wizard-custom-business-input" class="wizard-field-label">Your Business Type</label>
+                    <input type="text" id="wizard-custom-business-input" class="wizard-input" placeholder="Please enter your business type (e.g., Jewellery, Real Estate, Hardware)" autocomplete="organization" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Budget & Basic Info -->
+              <div class="wizard-step" data-step="3" hidden>
+                <h2 class="wizard-heading">What is your estimated budget?</h2>
+                <p class="wizard-subtext">Slide or type your approximate budget in INR (&#8377;).</p>
+
+                <div class="wizard-budget-box">
+                  <div class="wizard-budget-input-row">
+                    <label for="wizard-budget-input" class="wizard-field-label">Estimated Budget (INR)</label>
+                    <div class="wizard-currency-field">
+                      <span class="wizard-currency-prefix" aria-hidden="true">&#8377;</span>
+                      <input type="number" id="wizard-budget-input" class="wizard-input wizard-budget-number" value="15000" min="1000" step="500" inputmode="numeric" aria-label="Estimated budget in INR" />
+                    </div>
+                  </div>
+
+                  <div class="wizard-slider-wrap">
+                    <input type="range" id="wizard-budget-slider" class="wizard-slider" min="5000" max="100000" step="1000" value="15000" aria-label="Budget range slider" />
+                    <div class="wizard-slider-labels">
+                      <span>&#8377;5,000</span>
+                      <span>&#8377;50,000</span>
+                      <span>&#8377;1,00,000+</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="wizard-identity-grid">
+                  <div class="wizard-field-group">
+                    <label for="wizard-name-input" class="wizard-field-label">Your Name <span class="wizard-required">*</span></label>
+                    <input type="text" id="wizard-name-input" class="wizard-input" placeholder="e.g., Rahul Kumar" autocomplete="name" required />
+                  </div>
+                  <div class="wizard-field-group">
+                    <label for="wizard-city-input" class="wizard-field-label">City / Location</label>
+                    <input type="text" id="wizard-city-input" class="wizard-input" placeholder="e.g., Biharsharif, Patna" autocomplete="address-level2" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 4: Live Summary Preview & WhatsApp CTA -->
+              <div class="wizard-step" data-step="4" hidden>
+                <h2 class="wizard-heading">Review Your Enquiry</h2>
+                <p class="wizard-subtext">Everything looks good? Send it directly to our founder on WhatsApp.</p>
+
+                <div class="wizard-summary-box" aria-live="polite">
+                  <div class="wizard-summary-row">
+                    <span class="wizard-summary-label">Service</span>
+                    <span class="wizard-summary-value" id="preview-service">-</span>
+                  </div>
+                  <div class="wizard-summary-row">
+                    <span class="wizard-summary-label">Business Type</span>
+                    <span class="wizard-summary-value" id="preview-business">-</span>
+                  </div>
+                  <div class="wizard-summary-row">
+                    <span class="wizard-summary-label">Estimated Budget</span>
+                    <span class="wizard-summary-value" id="preview-budget">&#8377;15,000</span>
+                  </div>
+                  <div class="wizard-summary-row">
+                    <span class="wizard-summary-label">Name &amp; City</span>
+                    <span class="wizard-summary-value" id="preview-identity">-</span>
+                  </div>
+                </div>
+
+                <div class="wizard-final-actions">
+                  <button type="button" class="wizard-btn wizard-btn-secondary" id="wizard-edit-btn">Back / Edit Details</button>
+                  <a href="https://wa.me/918252702699" target="_blank" rel="noopener noreferrer" class="wizard-btn wizard-btn-whatsapp" id="wizard-wa-cta">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    <span>Send Enquiry on WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Bottom Action Bar (Steps 1 to 3) -->
+              <div class="wizard-actions" id="wizard-actions">
+                <button type="button" class="wizard-btn wizard-btn-secondary" id="wizard-back-btn" hidden>Back</button>
+                <button type="button" class="wizard-btn wizard-btn-primary" id="wizard-next-btn" disabled>Next</button>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Right Column: WhatsApp Form -->
-        <div class="contact-form-right">
-          <div class="contact-form-container">
-            <div class="quick-contact-grid">
-              <a href="tel:+918252702699" class="qc-card">
-                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <span>Call Us</span>
-              </a>
-              <a href="mailto:vyomarctechnologies@gmail.com" class="qc-card">
-                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                <span>Email Us</span>
-              </a>
-              <a href="https://maps.google.com/?q=Ramchandarpur,+Biharsharif,+Nalanda,+Bihar+803216" target="_blank" rel="noopener noreferrer" class="qc-card">
-                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Visit Us</span>
-              </a>
-            </div>
-            <h2 class="contact-form-title">Send a Direct Message</h2>
-            <p class="contact-form-sub">Fill out the details below to initiate a priority consultation on WhatsApp.</p>
-            
-            <form id="contact-form">
-              <div class="form-group">
-                <label for="fullName">Full Name</label>
-                <input type="text" id="fullName" name="name" class="form-control" placeholder="Full Name" required>
+          <div class="trust-badges">
+            <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> No Spam</div>
+            <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> Direct Founder Access</div>
+            <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> 100% Confidential</div>
+          </div>
+        </section>
+
+        <!-- Mithila Folk Heritage Section (Strictly below the Enquiry Wizard) -->
+        <section class="contact-heritage-section" aria-label="Mithila Folk Heritage">
+          <div class="contact-graphic-left">
+            <div class="madhubani-frame">
+              <div class="madhubani-inner-canvas">
+                <svg viewBox="0 0 500 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Madhubani Folk Art Illustration of Sun, Lotus and Twin Fish of Mithila" role="img">
+                  <defs>
+                    <radialGradient id="paperGlow" cx="50%" cy="50%" r="65%">
+                      <stop offset="0%" stop-color="#fffdf8"/>
+                      <stop offset="70%" stop-color="#fdf6e7"/>
+                      <stop offset="100%" stop-color="#f5e7c8"/>
+                    </radialGradient>
+                  </defs>
+
+                  <!-- Canvas Background -->
+                  <rect x="0" y="0" width="500" height="500" rx="16" fill="url(#paperGlow)"/>
+
+                  <!-- ==================== MADHUBANI GEOMETRIC BORDER ==================== -->
+                  <rect x="18" y="18" width="464" height="464" rx="10" fill="none" stroke="#0a192f" stroke-width="4"/>
+                  <rect x="26" y="26" width="448" height="448" rx="8" fill="none" stroke="#B22222" stroke-width="3"/>
+                  <rect x="36" y="36" width="428" height="428" rx="6" fill="none" stroke="#0a192f" stroke-width="2"/>
+
+                  <!-- Top & Bottom Triangular Chevrons (Katchni pattern) -->
+                  <path d="M 36,36 L 46,26 L 56,36 L 66,26 L 76,36 L 86,26 L 96,36 L 106,26 L 116,36 L 126,26 L 136,36 L 146,26 L 156,36 L 166,26 L 176,36 L 186,26 L 196,36 L 206,26 L 216,36 L 226,26 L 236,36 L 246,26 L 256,36 L 266,26 L 276,36 L 286,26 L 296,36 L 306,26 L 316,36 L 326,26 L 336,36 L 346,26 L 356,36 L 366,26 L 376,36 L 386,26 L 396,36 L 406,26 L 416,36 L 426,26 L 436,36 L 446,26 L 456,36 L 464,36" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                  <path d="M 36,464 L 46,474 L 56,464 L 66,474 L 76,464 L 86,474 L 96,464 L 106,474 L 116,464 L 126,474 L 136,464 L 146,474 L 156,464 L 166,474 L 176,464 L 186,474 L 196,464 L 206,474 L 216,464 L 226,474 L 236,464 L 246,474 L 256,464 L 266,474 L 276,464 L 286,474 L 296,464 L 306,474 L 316,464 L 326,474 L 336,464 L 346,474 L 356,464 L 366,474 L 376,464 L 386,474 L 396,464 L 406,474 L 416,464 L 426,474 L 436,464 L 446,474 L 456,464 L 464,464" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+
+                  <!-- Left & Right Border Sawtooth -->
+                  <path d="M 26,46 L 36,56 L 26,66 L 36,76 L 26,86 L 36,96 L 26,106 L 36,116 L 26,126 L 36,136 L 26,146 L 36,156 L 26,166 L 36,176 L 26,186 L 36,196 L 26,206 L 36,216 L 26,226 L 36,236 L 26,246 L 36,256 L 26,266 L 36,276 L 26,286 L 36,296 L 26,306 L 36,316 L 26,326 L 36,336 L 26,346 L 36,356 L 26,366 L 36,376 L 26,386 L 36,396 L 26,406 L 36,416 L 26,426 L 36,436 L 26,446 L 36,456" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
+                  <path d="M 474,46 L 464,56 L 474,66 L 464,76 L 474,86 L 464,96 L 474,106 L 464,116 L 474,126 L 464,136 L 474,146 L 464,156 L 474,166 L 464,176 L 474,186 L 464,196 L 474,206 L 464,216 L 474,226 L 464,236 L 474,246 L 464,256 L 474,266 L 464,276 L 474,286 L 464,296 L 474,306 L 464,316 L 474,326 L 464,336 L 474,346 L 464,356 L 474,366 L 464,376 L 474,386 L 464,396 L 474,406 L 464,416 L 474,426 L 464,436 L 474,446 L 464,456" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
+
+                  <!-- Four Corner Floral Accents -->
+                  <g transform="translate(56, 56)">
+                    <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
+                  </g>
+                  <g transform="translate(444, 56)">
+                    <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
+                  </g>
+                  <g transform="translate(56, 444)">
+                    <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
+                  </g>
+                  <g transform="translate(444, 444)">
+                    <circle cx="0" cy="0" r="14" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="7" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,14 C 12,24 24,12 14,0 C 24,-12 12,-24 0,-14 C -12,-24 -24,-12 -14,0 C -24,12 -12,24 0,14 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5" opacity="0.85"/>
+                  </g>
+
+                  <!-- ==================== CENTRAL SUN (SURYA DEVA) ==================== -->
+                  <g id="madhubani-sun" transform="translate(250, 140)">
+                    <g stroke="#0a192f" stroke-width="1.5">
+                      <path d="M 0,-62 Q 8,-78 0,-92 Q -8,-78 0,-62 Z" fill="#B22222"/>
+                      <path d="M 24,-57 Q 38,-70 35,-85 Q 24,-74 24,-57 Z" fill="#FFD700"/>
+                      <path d="M 44,-44 Q 65,-51 65,-65 Q 50,-58 44,-44 Z" fill="#B22222"/>
+                      <path d="M 57,-24 Q 78,-26 85,-35 Q 70,-38 57,-24 Z" fill="#FFD700"/>
+                      <path d="M 62,0 Q 78,8 92,0 Q 78,-8 62,0 Z" fill="#B22222"/>
+                      <path d="M 57,24 Q 70,38 85,35 Q 74,24 57,24 Z" fill="#FFD700"/>
+                      <path d="M 44,44 Q 51,65 65,65 Q 58,50 44,44 Z" fill="#B22222"/>
+                      <path d="M 24,57 Q 26,78 35,85 Q 38,70 24,57 Z" fill="#FFD700"/>
+                      <path d="M 0,62 Q -8,78 0,92 Q 8,78 0,62 Z" fill="#B22222"/>
+                      <path d="M -24,57 Q -38,70 -35,85 Q -24,74 -24,57 Z" fill="#FFD700"/>
+                      <path d="M -44,44 Q -65,51 -65,65 Q -50,58 -44,44 Z" fill="#B22222"/>
+                      <path d="M -57,24 Q -78,26 -85,35 Q -70,38 -57,24 Z" fill="#FFD700"/>
+                      <path d="M -62,0 Q -78,-8 -92,0 Q -78,8 -62,0 Z" fill="#B22222"/>
+                      <path d="M -57,-24 Q -70,-38 -85,-35 Q -74,-24 -57,-24 Z" fill="#FFD700"/>
+                      <path d="M -44,-44 Q -51,-65 -65,-65 Q -58,-50 -44,-44 Z" fill="#B22222"/>
+                      <path d="M -24,-57 Q -26,-78 -35,-85 Q -38,-70 -24,-57 Z" fill="#FFD700"/>
+                    </g>
+
+                    <circle cx="0" cy="0" r="60" fill="#FFD700" stroke="#0a192f" stroke-width="2.5"/>
+                    <circle cx="0" cy="0" r="54" fill="none" stroke="#B22222" stroke-width="2" stroke-dasharray="4,3"/>
+                    <circle cx="0" cy="0" r="48" fill="#fffdf8" stroke="#0a192f" stroke-width="2"/>
+
+                    <!-- Forehead Tilak -->
+                    <path d="M 0,-40 L 4,-24 L -4,-24 Z" fill="#B22222" stroke="#0a192f" stroke-width="1"/>
+                    <circle cx="0" cy="-20" r="3.5" fill="#B22222"/>
+                    <circle cx="0" cy="-20" r="1.5" fill="#FFD700"/>
+
+                    <!-- Left Almond Eye -->
+                    <path d="M -28,-10 Q -15,-20 -2,-10 Q -15,-1 -28,-10 Z" fill="#ffffff" stroke="#0a192f" stroke-width="1.8"/>
+                    <circle cx="-15" cy="-10" r="4.5" fill="#000080"/>
+                    <circle cx="-16" cy="-11" r="1.5" fill="#ffffff"/>
+                    <path d="M -30,-15 Q -15,-24 0,-15" fill="none" stroke="#0a192f" stroke-width="1.5"/>
+
+                    <!-- Right Almond Eye -->
+                    <path d="M 2,-10 Q 15,-20 28,-10 Q 15,-1 2,-10 Z" fill="#ffffff" stroke="#0a192f" stroke-width="1.8"/>
+                    <circle cx="15" cy="-10" r="4.5" fill="#000080"/>
+                    <circle cx="14" cy="-11" r="1.5" fill="#ffffff"/>
+                    <path d="M 0,-15 Q 15,-24 30,-15" fill="none" stroke="#0a192f" stroke-width="1.5"/>
+
+                    <!-- Nose & Traditional Nath -->
+                    <path d="M 0,-16 L 2,4 L -4,8 L 4,8" fill="none" stroke="#0a192f" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="6" cy="8" r="4" fill="none" stroke="#B22222" stroke-width="1.2"/>
+                    <circle cx="8" cy="11" r="1.5" fill="#FFD700"/>
+
+                    <!-- Lips -->
+                    <path d="M -12,20 Q 0,28 12,20 Q 0,22 -12,20 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.2"/>
+                    <circle cx="-28" cy="10" r="2" fill="#B22222"/>
+                    <circle cx="-32" cy="14" r="1.5" fill="#FFD700"/>
+                    <circle cx="28" cy="10" r="2" fill="#B22222"/>
+                    <circle cx="32" cy="14" r="1.5" fill="#FFD700"/>
+                  </g>
+
+                  <!-- ==================== TWIN SACRED FISHES (MATSYA) ==================== -->
+                  <!-- Left Fish -->
+                  <g id="madhubani-fish-left" transform="translate(145, 305) rotate(25)">
+                    <path d="M -90,0 Q -40,-45 40,-35 Q 85,-20 95,0 Q 85,20 40,35 Q -40,45 -90,0 Z" fill="#000080" stroke="#0a192f" stroke-width="2.5"/>
+                    <path d="M -90,0 Q -40,45 40,35 Q 85,20 95,0 Q 40,10 -90,0 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M -10,-40 Q 20,-65 50,-35 Q 20,-38 -10,-40 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,-42 L 30,-48 M 10,-40 L 40,-44" stroke="#0a192f" stroke-width="1.2"/>
+                    <path d="M -10,40 Q 20,65 50,35 Q 20,38 -10,40 Z" fill="#228B22" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,42 L 30,48 M 10,40 L 40,44" stroke="#0a192f" stroke-width="1.2"/>
+                    <path d="M 85,-10 Q 125,-40 145,-15 Q 120,0 95,0 Q 120,0 145,15 Q 125,40 85,10 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M 95,0 L 140,-12 M 95,0 L 140,12 M 95,0 L 142,0" stroke="#B22222" stroke-width="1.5"/>
+                    <g stroke="#FFD700" stroke-width="1.8" fill="none">
+                      <path d="M -30,-25 Q -15,0 -30,25"/>
+                      <path d="M -15,-30 Q 0,0 -15,30"/>
+                      <path d="M 0,-32 Q 15,0 0,32"/>
+                      <path d="M 15,-30 Q 30,0 15,30"/>
+                      <path d="M 30,-25 Q 45,0 30,25"/>
+                      <path d="M 45,-18 Q 60,0 45,18"/>
+                    </g>
+                    <path d="M -50,-25 Q -35,0 -50,25" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+                    <path d="M -55,-22 Q -40,0 -55,22" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+                    <circle cx="-68" cy="-5" r="9" fill="#ffffff" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="-68" cy="-5" r="5" fill="#0a192f"/>
+                    <circle cx="-70" cy="-6" r="1.5" fill="#ffffff"/>
+                    <path d="M -80,-10 Q -68,-18 -56,-10" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+                    <path d="M -90,0 L -98,-3 M -90,0 L -98,3" stroke="#0a192f" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+
+                  <!-- Right Fish -->
+                  <g id="madhubani-fish-right" transform="translate(355, 305) scale(-1, 1) rotate(25)">
+                    <path d="M -90,0 Q -40,-45 40,-35 Q 85,-20 95,0 Q 85,20 40,35 Q -40,45 -90,0 Z" fill="#228B22" stroke="#0a192f" stroke-width="2.5"/>
+                    <path d="M -90,0 Q -40,45 40,35 Q 85,20 95,0 Q 40,10 -90,0 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M -10,-40 Q 20,-65 50,-35 Q 20,-38 -10,-40 Z" fill="#B22222" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,-42 L 30,-48 M 10,-40 L 40,-44" stroke="#0a192f" stroke-width="1.2"/>
+                    <path d="M -10,40 Q 20,65 50,35 Q 20,38 -10,40 Z" fill="#000080" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,42 L 30,48 M 10,40 L 40,44" stroke="#0a192f" stroke-width="1.2"/>
+                    <path d="M 85,-10 Q 125,-40 145,-15 Q 120,0 95,0 Q 120,0 145,15 Q 125,40 85,10 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M 95,0 L 140,-12 M 95,0 L 140,12 M 95,0 L 142,0" stroke="#FFD700" stroke-width="1.5"/>
+                    <g stroke="#ffffff" stroke-width="1.8" fill="none">
+                      <path d="M -30,-25 Q -15,0 -30,25"/>
+                      <path d="M -15,-30 Q 0,0 -15,30"/>
+                      <path d="M 0,-32 Q 15,0 0,32"/>
+                      <path d="M 15,-30 Q 30,0 15,30"/>
+                      <path d="M 30,-25 Q 45,0 30,25"/>
+                      <path d="M 45,-18 Q 60,0 45,18"/>
+                    </g>
+                    <path d="M -50,-25 Q -35,0 -50,25" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+                    <path d="M -55,-22 Q -40,0 -55,22" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+                    <circle cx="-68" cy="-5" r="9" fill="#ffffff" stroke="#0a192f" stroke-width="2"/>
+                    <circle cx="-68" cy="-5" r="5" fill="#0a192f"/>
+                    <circle cx="-70" cy="-6" r="1.5" fill="#ffffff"/>
+                    <path d="M -80,-10 Q -68,-18 -56,-10" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+                    <path d="M -90,0 L -98,-3 M -90,0 L -98,3" stroke="#0a192f" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+
+                  <!-- ==================== BLOOMING LOTUS (KAMAL) ==================== -->
+                  <g id="madhubani-lotus" transform="translate(250, 395)">
+                    <path d="M -160,35 Q -120,25 -80,35 Q -40,45 0,35 Q 40,25 80,35 Q 120,45 160,35" fill="none" stroke="#000080" stroke-width="2.5"/>
+                    <path d="M -140,45 Q -100,35 -60,45 Q -20,55 20,45 Q 60,35 100,45 Q 140,55 180,45" fill="none" stroke="#228B22" stroke-width="2"/>
+                    <path d="M 0,20 Q -60,40 -110,15 Q -125,-5 -95,-10 Q -50,5 0,20 Z" fill="#228B22" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M 0,20 Q 60,40 110,15 Q 125,-5 95,-10 Q 50,5 0,20 Z" fill="#228B22" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M -50,15 Q -80,10 -100,0 M -40,18 Q -70,22 -95,12" stroke="#FFD700" stroke-width="1.2"/>
+                    <path d="M 50,15 Q 80,10 100,0 M 40,18 Q 70,22 95,12" stroke="#FFD700" stroke-width="1.2"/>
+                    <path d="M -70,10 Q -95,-40 -50,-65 Q -30,-40 0,15 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M 70,10 Q 95,-40 50,-65 Q 30,-40 0,15 Z" fill="#B22222" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M -50,-55 Q -38,-30 -15,10 M 50,-55 Q 38,-30 15,10" stroke="#FFD700" stroke-width="1.5"/>
+                    <path d="M -45,15 Q -60,-55 -25,-80 Q -5,-45 0,18 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M 45,15 Q 60,-55 25,-80 Q 5,-45 0,18 Z" fill="#FFD700" stroke="#0a192f" stroke-width="2"/>
+                    <path d="M -25,-70 Q -15,-35 0,15 M 25,-70 Q 15,-35 0,15" stroke="#B22222" stroke-width="1.5"/>
+                    <path d="M 0,20 Q -25,-40 0,-95 Q 25,-40 0,20 Z" fill="#B22222" stroke="#0a192f" stroke-width="2.2"/>
+                    <path d="M 0,15 Q -12,-35 0,-85 Q 12,-35 0,15 Z" fill="#FFD700" stroke="#0a192f" stroke-width="1.5"/>
+                    <path d="M 0,-75 L 0,10" stroke="#B22222" stroke-width="1.5"/>
+                    <circle cx="0" cy="-95" r="3.5" fill="#FFD700" stroke="#0a192f" stroke-width="1.2"/>
+                  </g>
+                </svg>
               </div>
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-control" placeholder="Email Address" required>
+              <div class="madhubani-caption">
+                <span class="madhubani-badge">Mithila Folk Heritage</span>
+                <p class="madhubani-title">Sacred Sun &amp; Twin Fish &bull; Roots of Bihar</p>
               </div>
-              <div class="form-group">
-                <label for="subject">Subject / Service Needed</label>
-                <select id="subject" name="subject" class="form-control" required>
-                  <option value="" disabled selected>Select a Service</option>
-                  <option value="Website Development">Website Development</option>
-                  <option value="App Development">App Development</option>
-                  <option value="UI/UX Design">UI/UX Design</option>
-                  <option value="WhatsApp Automation">WhatsApp Automation</option>
-                  <option value="Business Consultant">Business Consultant</option>
-                  <option value="Website Audit">Website Audit</option>
-                  <option value="Branding">Branding</option>
-                  <option value="SEO">SEO</option>
-                  <option value="Other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" class="form-control" rows="5" placeholder="Write your detailed message here..." required></textarea>
-              </div>
-              <button type="submit" class="btn-primary" style="width: 100%;">Submit via WhatsApp</button>
-            </form>
-            <div class="trust-badges">
-              <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> No Spam</div>
-              <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> Direct Founder Access</div>
-              <div class="tb-item"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> 100% Confidential</div>
             </div>
           </div>
-        </div>
+        </section>
       </div>
     </main>
 
@@ -619,40 +775,7 @@
     </footer>
 
     <script src="script.js" defer></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const contactForm = document.querySelector('.contact-form-right form');
-        if (contactForm) {
-          contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = document.getElementById('fullName').value;
-            const email = document.getElementById('email').value;
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value;
-
-            // Generate current time string
-            const now = new Date();
-            const dateString = now.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
-            const timeString = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
-
-            // Construct the bolded ticket format
-            const text = `*PROJECT REQUEST*%0A%0A` +
-                         `*CLIENT DETAILS:*%0A` +
-                         `- Name: ${name}%0A` +
-                         `- Email: ${email}%0A%0A` +
-                         `*REQUIREMENT:*%0A` +
-                         `- Service: ${subject}%0A` +
-                         `- Details: ${message}%0A%0A` +
-                         `*Received on:* ${dateString} at ${timeString}`;
-
-            // Create WhatsApp URL
-            const waUrl = `https://wa.me/918252702699?text=${text}`;
-            window.open(waUrl, '_blank');
-            contactForm.reset();
-          });
-        }
-      });
-    </script>
+    <script src="js/contact-wizard.js" defer></script>
   
     <!-- Mobile WhatsApp Floating Button -->
     <a href="https://wa.me/918252702699?text=Hello%20VYOMARC%20Technologies,%20I%20am%20interested%20in%20your%20services." class="mobile-wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
