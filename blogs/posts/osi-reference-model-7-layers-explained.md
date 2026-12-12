@@ -1,3 +1,11 @@
+---
+title: OSI Model 7 Layers Explained in Simple Hindi (With Diagram)
+date: 2026-11-12
+author: Saurabh M. Kumar
+category: B.Tech Study Notes
+excerpt: B.Tech exam ke liye OSI Model ka easy explanation. Har layer ka kaam, data flow, aur advantages/disadvantages diagrams ke saath padhein.
+---
+
 ![B.Tech Study Notes](https://img.shields.io/badge/B.Tech_Notes-Computer_Networks-blue?style=for-the-badge&logo=codeforces) ![Semester Exam](https://img.shields.io/badge/Subject-Data_Communication_&_Networks-success?style=for-the-badge)
 
 ---
