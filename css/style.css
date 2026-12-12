@@ -7807,20 +7807,22 @@ a,
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  padding: 10px 20px;
-  border-radius: 50px;
+  background: transparent;
+  border: none;
+  padding: 0 20px;
+  border-radius: 0;
+  box-shadow: none;
   margin: 0 12px;
   flex-shrink: 0;
-  transition: all 0.3s ease;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .client-pill:hover {
-  background: #ffffff;
-  border-color: #38bdf8;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transform: scale(1.04);
+  opacity: 0.85;
 }
 
 .pill-logo {
@@ -7965,6 +7967,19 @@ a,
   }
 }
 
+@media (max-width: 1024px) {
+  .b2b-hero-split {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .b2b-hero-desc {
+    margin: 0 auto;
+  }
+  .b2b-hero-media {
+    display: none !important;
+  }
+}
+
 @media (max-width: 768px) {
   .b2b-clients-hero {
     min-height: auto;
@@ -7980,17 +7995,7 @@ a,
     margin: 0 auto;
   }
   .b2b-hero-media {
-    position: relative;
-    top: auto;
-    right: auto;
-    width: 100%;
-    height: 300px;
-    margin-top: 28px;
-    border-radius: 16px;
-    mask-image: none;
-    -webkit-mask-image: none;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-    pointer-events: auto;
+    display: none !important;
   }
   .b2b-hero-media::after {
     display: none;
