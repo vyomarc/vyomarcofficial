@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HORIZON v1.0.0 Release Notes &amp; Changelog | School ERP by VYOMARC</title>
+  <meta name="description" content="HORIZON School ERP v1.0.0 release notes (December 2026, Stable). Explore live offline modules, Ed25519 licensing, security updates, and system specs." />
+  <link rel="canonical" href="https://vyomarctech.com/horizon/changelog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vyomarctech.com/horizon/changelog/" />
+  <meta property="og:title" content="HORIZON v1.0.0 Release Notes &amp; Changelog | School ERP by VYOMARC" />
+  <meta property="og:description" content="HORIZON School ERP v1.0.0 release notes (December 2026, Stable). Explore live offline modules, Ed25519 licensing, security updates, and system specs." />
+  <meta property="og:image" content="https://vyomarctech.com/horizon/images/horizon-og-preview.webp" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://vyomarctech.com/horizon/changelog/" />
+  <meta name="twitter:title" content="HORIZON v1.0.0 Release Notes &amp; Changelog | School ERP by VYOMARC" />
+  <meta name="twitter:description" content="HORIZON School ERP v1.0.0 release notes (December 2026, Stable). Explore live offline modules, Ed25519 licensing, security updates, and system specs." />
+  <meta name="twitter:image" content="https://vyomarctech.com/horizon/images/horizon-og-preview.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+
+  <link rel="stylesheet" href="../css/horizon.css?v=7" />
+  <link rel="stylesheet" href="../css/docs.css?v=4" />
+
+  <style>
+    .hz-changelog-card code {
+      font-family: var(--hz-font-mono);
+      font-size: 0.86em;
+      background-color: #F1F5F9;
+      color: var(--hz-navy);
+      padding: 2px 6px;
+      border-radius: 5px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .hz-release-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .hz-roadmap-callout {
+      background-color: var(--hz-bg-slate);
+      border: 1px dashed #CBD5E1;
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 18px 0 24px;
+    }
+    .hz-helper-bar {
+      background-color: var(--hz-bg-white);
+      border: 1px solid var(--hz-border);
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--hz-shadow-card);
+    }
+    .hz-helper-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+
+  <link rel="icon" href="/images/icons/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://vyomarctech.com/horizon/changelog/#webpage",
+        "url": "https://vyomarctech.com/horizon/changelog/",
+        "name": "HORIZON v1.0.0 Release Notes & Changelog | School ERP by VYOMARC",
+        "description": "HORIZON School ERP v1.0.0 release notes (December 2026, Stable). Explore live offline modules, Ed25519 licensing, security updates, and system specs.",
+        "datePublished": "2026-12-01",
+        "publisher": { "@type": "Organization", "name": "VYOMARC Technologies", "url": "https://vyomarctech.com/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vyomarctech.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://vyomarctech.com/products/" },
+          { "@type": "ListItem", "position": 3, "name": "HORIZON", "item": "https://vyomarctech.com/horizon/" },
+          { "@type": "ListItem", "position": 4, "name": "Changelog", "item": "https://vyomarctech.com/horizon/changelog/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zj11x4ftre");
+  </script>
+</head>
+<body class="hz-body">
+
+  <header class="hz-subnav">
+    <div class="hz-subnav-inner">
+      <div class="hz-subnav-left">
+        <a href="../../products/" class="hz-back-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          <span>VYOMARC Products</span>
+        </a>
+        <a href="../" class="hz-subnav-brand">
+          <span class="hz-subnav-brand-title">HORIZON</span>
+          <span class="hz-subnav-brand-sub">School ERP by VYOMARC</span>
+        </a>
+      </div>
+
+      <nav class="hz-subnav-links" aria-label="HORIZON Navigation">
+        <a href="../" class="hz-subnav-link">Overview</a>
+        <a href="../docs/" class="hz-subnav-link">Docs</a>
+        <a href="../support/" class="hz-subnav-link">Support</a>
+        <a href="./" class="hz-subnav-link is-active">Changelog</a>
+      </nav>
+
+      <div class="hz-subnav-actions">
+        <a href="https://wa.me/918252702699?text=Hello%20VYOMARC%20Technologies,%20I%20would%20like%20to%20book%20a%20live%20demo%20of%20HORIZON%20School%20ERP." target="_blank" rel="noopener noreferrer" class="hz-btn hz-btn-whatsapp">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          <span>Book Demo</span>
+        </a>
+        <button type="button" class="hz-menu-toggle" id="hz-menu-toggle" aria-label="Toggle HORIZON Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="hz-mobile-drawer" id="hz-mobile-drawer" aria-hidden="true">
+      <a href="../">Overview</a>
+      <a href="../docs/">Docs</a>
+      <a href="../support/">Support</a>
+      <a href="./" class="is-active">Changelog</a>
+      <a href="../../products/">VYOMARC Products</a>
+      <a href="https://wa.me/918252702699?text=Hello%20VYOMARC%20Technologies,%20I%20would%20like%20to%20book%20a%20live%20demo%20of%20HORIZON%20School%20ERP." target="_blank" rel="noopener noreferrer">Book Demo on WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hz-docs-hero">
+      <div class="hz-container">
+        <nav class="hz-breadcrumb" style="margin-bottom: 14px;" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../products/">Products</a>
+          <span aria-hidden="true">/</span>
+          <a href="../">HORIZON</a>
+          <span aria-hidden="true">/</span>
+          <span class="hz-breadcrumb-current">Changelog</span>
+        </nav>
+
+        <h1 class="hz-docs-hero-title">HORIZON Release Notes &amp; Changelog</h1>
+        <p class="hz-docs-hero-sub"><strong>School ERP by VYOMARC</strong>: All notable changes, new features, and fixes for HORIZON School ERP are documented on this page.</p>
+
+        <div class="hz-release-meta">
+          <span class="hz-badge hz-badge-mono-dark">v1.0.0</span>
+          <span class="hz-badge hz-badge-cyan-dark">Initial Production Release</span>
+          <span class="hz-badge hz-badge-mono-dark">Release Date: December 2026</span>
+          <span class="hz-badge hz-badge-emerald-dark">Status: Stable</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="hz-section hz-section-slate">
+      <div class="hz-legal-shell">
+        <div class="hz-cl-timeline">
+          <div class="hz-cl-entry">
+            <article class="hz-legal-card hz-cl-card">
+              <div class="hz-cl-header">
+                <span class="hz-cl-ver">v1.0.0</span>
+                <span class="hz-cl-date">December 2026</span>
+                <span class="hz-cl-status">Status: Stable</span>
+              </div>
+
+              <div class="hz-cl-section hz-cl-section-added">
+                <h2>Added (Live in <code>v1.0.0</code>)</h2>
+                <ul>
+                  <li><strong>Core School Management (<code>CORE_STUDENTS</code>):</strong> Complete student admission, profile management, class and section organization, and CSV/Excel import-export support.</li>
+                  <li><strong>Fee Management (<code>FEES</code>):</strong> Fee structure setup, monthly and custom fee collection, pending dues tracking, and printable fee receipts.</li>
+                  <li><strong>Certificates (<code>CERTIFICATES</code>):</strong> Quick generation and printing of school certificates (Transfer Certificate, Bonafide, etc.).</li>
+                  <li><strong>Exams &amp; Results (<code>EXAMS</code>):</strong> Exam setup, marks entry, and result and report card generation.</li>
+                  <li><strong>Daybook (<code>DAYBOOK</code>):</strong> Daily income and expense ledger for school accounts.</li>
+                  <li><strong>Offline Architecture:</strong> Fast local SQLite database stored safely at <code>AppData\Roaming\VYOMARC School ERP\</code> that works without internet.</li>
+                  <li><strong>Modular Hardware-Bound Licensing:</strong> Ed25519 offline license key activation tied to the school PC with flexible module selection (<code>lock</code> and <code>hide</code> view modes) and annual or lifetime validity.</li>
+                  <li><strong>Windows Installer (<code>HORIZON-School-ERP-Setup.exe</code>):</strong> Guided NSIS setup wizard with End-User License Agreement (EULA) screen, custom install location, and Desktop and Start Menu shortcuts.</li>
+                </ul>
+              </div>
+
+              <div class="hz-cl-section hz-cl-section-security">
+                <h2>Security &amp; Stability</h2>
+                <ul>
+                  <li>Excluded all private licensing keys, local databases, and development backups from production builds.</li>
+                  <li>Packaged all required nested runtime dependencies cleanly so Excel export (<code>exceljs</code>) and core modules run smoothly offline.</li>
+                </ul>
+              </div>
+
+              <div class="hz-cl-section hz-cl-section-planned">
+                <div class="hz-cl-planned-head">
+                  <h2>Coming Soon (Planned Roadmap, Not Live in <code>v1.0.0</code>)</h2>
+                  <span class="hz-cl-planned-tag">Planned</span>
+                </div>
+                <ul>
+                  <li><span class="hz-badge hz-badge-planned">Coming Soon (V1.5)</span> <strong>Student Daily Attendance (<code>ATTENDANCE</code>):</strong> Daily student attendance recording and reporting (not active in <code>v1.0.0</code>).</li>
+                  <li><span class="hz-badge hz-badge-planned">Coming Soon (V1.5 / V2.0)</span> <strong>Google Drive Cloud Auto-Backup (<code>DRIVE_BACKUP</code>):</strong> Optional cloud backup sync alongside offline local backup protection (not active in <code>v1.0.0</code>).</li>
+                </ul>
+              </div>
+
+              <div class="hz-cl-section hz-cl-section-reqs">
+                <h2>System Requirements</h2>
+                <div class="hz-cl-table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Component</th>
+                        <th>Minimum</th>
+                        <th>Recommended</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Operating System</strong></td>
+                        <td>Windows 10 (64-bit)</td>
+                        <td>Windows 10 or Windows 11 (64-bit)</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Processor</strong></td>
+                        <td>Dual-Core 1.8 GHz</td>
+                        <td>Intel Core i3 or AMD Ryzen 3 or higher</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Memory (RAM)</strong></td>
+                        <td>4 GB</td>
+                        <td>8 GB or higher</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Storage</strong></td>
+                        <td>500 MB free space</td>
+                        <td>2 GB+ free SSD space (for photos, backups, and exports)</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Display</strong></td>
+                        <td>1024 x 680</td>
+                        <td>1280 x 800 or 1920 x 1080</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Internet</strong></td>
+                        <td colspan="2">Not required for daily operation (optional only for software updates or future optional cloud features)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p>For full printer compatibility details (58mm and 80mm Thermal, A5 Dual-Copy, and A4), see <a href="../docs/system-requirements.html">System Requirements &amp; Printers</a>.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="hz-cl-helper">
+          <div>
+            <strong style="color: var(--hz-navy);">Need help updating from an older version?</strong>
+          </div>
+          <div class="hz-cl-helper-links">
+            <a href="../docs/" class="hz-btn hz-btn-secondary">Documentation</a>
+            <a href="../docs/user-guide.html" class="hz-btn hz-btn-secondary">User Guide</a>
+            <a href="../support/" class="hz-btn hz-btn-secondary">Support</a>
+            <a href="../terms/" class="hz-btn hz-btn-secondary">Terms &amp; EULA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hz-footer">
+    <div class="hz-container">
+      <div class="hz-footer-grid">
+        <div>
+          <div class="hz-lockup hz-lockup--dark">
+            <span class="hz-lockup-title">HORIZON</span>
+            <span class="hz-lockup-sub">School ERP by VYOMARC</span>
+          </div>
+          <p style="margin-top: 12px; font-size: 0.9rem; color: #94A3B8; line-height: 1.55;">Offline, fast, and secure desktop School ERP built for Indian schools.</p>
+        </div>
+
+        <div class="hz-footer-col">
+          <h4>Product</h4>
+          <ul class="hz-footer-list">
+            <li><a href="../">Overview</a></li>
+            <li><a href="../docs/">Documentation</a></li>
+            <li><a href="../support/">Support</a></li>
+            <li><a href="./">Release Notes</a></li>
+            <li><a href="../terms/">Terms &amp; Conditions</a></li>
+            <li><a href="../privacy/">Privacy Policy</a></li>
+            <li><a href="../refund/">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="hz-footer-col">
+          <h4>VYOMARC</h4>
+          <ul class="hz-footer-list">
+            <li><a href="../../">Main Website</a></li>
+            <li><a href="../../products/">Products Hub</a></li>
+            <li><a href="../../contactus.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="hz-footer-col">
+          <h4>Contact</h4>
+          <ul class="hz-footer-list">
+            <li>Ramchandarpur, Biharsharif, Nalanda, Bihar, 803216</li>
+            <li>Phone / WhatsApp: <a href="tel:+918252702699">+91 825 270 2699</a></li>
+            <li>Email: <a href="mailto:vyomarctechnologies@gmail.com">vyomarctechnologies@gmail.com</a></li>
+            <li>Hours: Mon-Sat, 10:00 AM to 4:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hz-footer-bottom">
+        <span>&copy; 2026 VYOMARC Technologies. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="hz-scroll-top" id="hz-scroll-top" aria-label="Scroll to top" title="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <a href="https://wa.me/918252702699?text=Hello%20VYOMARC%20Technologies,%20I%20would%20like%20to%20book%20a%20live%20demo%20of%20HORIZON%20School%20ERP." target="_blank" rel="noopener noreferrer" class="hz-mobile-wa" aria-label="Book HORIZON Demo on WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="../js/horizon.js?v=1" defer></script>
+</body>
+</html>

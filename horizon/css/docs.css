@@ -1,0 +1,500 @@
+/* ==========================================================================
+   HORIZON Documentation Portal Stylesheet (Phase 3)
+   Strictly scoped to .hz-docs-* classes using Phase 1 fusion tokens.
+   ========================================================================== */
+
+/* Compact Dark Navy Documentation Header */
+.hz-docs-hero {
+  background: radial-gradient(circle at 85% 20%, rgba(0, 229, 255, 0.14), transparent 45%), var(--hz-navy);
+  color: #FFFFFF;
+  padding: 36px 0 42px;
+}
+
+.hz-docs-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hz-docs-hero-title {
+  font-family: var(--hz-font-sans);
+  font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+.hz-docs-hero-sub {
+  font-size: 0.98rem;
+  color: var(--hz-text-dark-muted);
+  margin: 0;
+  max-width: 680px;
+  line-height: 1.55;
+}
+
+/* Two-Column Portal Layout */
+.hz-docs-portal {
+  background-color: var(--hz-bg-slate);
+  padding: 36px 0 72px;
+}
+
+.hz-docs-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 32px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* Sticky Desktop Sidebar */
+.hz-docs-sidebar {
+  position: sticky;
+  top: 92px;
+  align-self: start;
+  max-height: calc(100vh - 116px);
+  overflow-y: auto;
+  background-color: var(--hz-bg-white);
+  border: 1px solid var(--hz-border);
+  border-radius: 16px;
+  padding: 20px 16px;
+  box-sizing: border-box;
+  box-shadow: var(--hz-shadow-card);
+}
+
+.hz-docs-drawer-head {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--hz-border);
+}
+
+.hz-docs-drawer-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--hz-navy);
+}
+
+.hz-docs-drawer-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--hz-border);
+  background-color: var(--hz-bg-slate);
+  color: var(--hz-navy);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hz-docs-nav-group {
+  margin-bottom: 20px;
+}
+
+.hz-docs-nav-group:last-child {
+  margin-bottom: 0;
+}
+
+.hz-docs-nav-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--hz-text-muted);
+  margin: 0 0 8px 10px;
+}
+
+.hz-docs-nav-link {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--hz-text-primary);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hz-docs-nav-link:hover {
+  background-color: var(--hz-bg-slate);
+  color: var(--hz-link-blue);
+}
+
+.hz-docs-nav-link.is-active {
+  background-color: var(--hz-navy);
+  color: #FFFFFF;
+  border-left-color: var(--hz-cyan);
+}
+
+/* Mobile Drawer Trigger & Backdrop */
+.hz-docs-mobile-bar {
+  display: none;
+  margin-bottom: 16px;
+}
+
+.hz-docs-mobile-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  background-color: var(--hz-navy);
+  color: #FFFFFF;
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  border-radius: 12px;
+  font-family: var(--hz-font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hz-docs-mobile-trigger span:last-child {
+  color: var(--hz-cyan);
+  font-size: 0.82rem;
+}
+
+.hz-docs-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1400;
+  background-color: rgba(10, 31, 68, 0.6);
+}
+
+.hz-docs-backdrop.is-open {
+  display: block;
+}
+
+/* Reading Area */
+.hz-docs-article {
+  min-width: 0;
+  background-color: var(--hz-bg-white);
+  border: 1px solid var(--hz-border);
+  border-radius: 20px;
+  padding: 36px 40px;
+  box-sizing: border-box;
+  box-shadow: var(--hz-shadow-card);
+}
+
+.hz-docs-guide[hidden] {
+  display: none;
+}
+
+.hz-docs-guide h2 {
+  font-size: clamp(1.55rem, 2.8vw, 2rem);
+  font-weight: 800;
+  color: var(--hz-navy);
+  margin: 0 0 14px;
+  line-height: 1.25;
+}
+
+.hz-docs-guide h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--hz-navy);
+  margin: 28px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--hz-border);
+}
+
+.hz-docs-guide p,
+.hz-docs-guide li {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--hz-text-primary);
+}
+
+.hz-docs-guide ul,
+.hz-docs-guide ol {
+  padding-left: 22px;
+  margin: 10px 0 18px;
+}
+
+.hz-docs-guide li {
+  margin-bottom: 6px;
+}
+
+.hz-docs-guide a {
+  color: var(--hz-link-blue);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Callout Boxes */
+.hz-docs-callout {
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 20px 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--hz-text-primary);
+  background-color: var(--hz-bg-slate);
+  border-left: 4px solid var(--hz-link-blue);
+}
+
+.hz-docs-callout--important {
+  border-left-color: var(--hz-navy);
+}
+
+.hz-docs-callout--caution {
+  border-left-color: #D97706;
+  background-color: #FFFBEB;
+}
+
+/* Tables */
+.hz-docs-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+}
+
+.hz-docs-guide table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.hz-docs-guide th,
+.hz-docs-guide td {
+  padding: 11px 14px;
+  border: 1px solid var(--hz-border);
+  text-align: left;
+}
+
+.hz-docs-guide th {
+  background-color: var(--hz-bg-slate);
+  color: var(--hz-navy);
+  font-weight: 700;
+}
+
+/* Inline JetBrains Mono Tags & Copyable Dark Navy Code Blocks */
+.hz-docs-guide code {
+  font-family: var(--hz-font-mono);
+  font-size: 0.86em;
+  background-color: #F1F5F9;
+  color: var(--hz-navy);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.hz-code-block {
+  background-color: var(--hz-navy);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  border-radius: 12px;
+  margin: 18px 0;
+  overflow: hidden;
+}
+
+.hz-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background-color: var(--hz-navy-hover);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hz-code-label {
+  font-family: var(--hz-font-mono);
+  font-size: 0.74rem;
+  color: var(--hz-cyan);
+  font-weight: 600;
+}
+
+.hz-copy-btn {
+  font-family: var(--hz-font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  background-color: rgba(0, 229, 255, 0.12);
+  color: var(--hz-cyan);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hz-copy-btn:hover {
+  background-color: var(--hz-cyan);
+  color: var(--hz-navy);
+}
+
+.hz-code-block pre {
+  margin: 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  font-family: var(--hz-font-mono);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #F8FAFC;
+}
+
+.hz-code-block pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+/* Previous / Next Guide Navigation */
+.hz-docs-prevnext {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hz-border);
+}
+
+.hz-docs-pn-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--hz-border);
+  background-color: var(--hz-bg-slate);
+  color: var(--hz-navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.hz-docs-pn-btn:hover {
+  border-color: var(--hz-link-blue);
+  color: var(--hz-link-blue);
+  background-color: var(--hz-bg-white);
+}
+
+/* Responsive Collapsible Sidebar Drawer */
+@media (max-width: 960px) {
+  .hz-docs-layout {
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+    gap: 0;
+  }
+
+  .hz-docs-mobile-bar {
+    display: block;
+    position: sticky;
+    top: 76px;
+    z-index: 900;
+  }
+
+  .hz-docs-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(300px, 86vw);
+    max-height: 100vh;
+    z-index: 1500;
+    border-radius: 0 16px 16px 0;
+    transform: translateX(-105%);
+    transition: transform 0.25s ease;
+  }
+
+  .hz-docs-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .hz-docs-drawer-head {
+    display: flex;
+  }
+
+  .hz-docs-article {
+    padding: 24px 20px;
+  }
+}
+
+/* Docs Hub Guide Index Cards */
+.hz-docs-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.hz-docs-hub-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid var(--hz-border);
+  background-color: var(--hz-bg-slate);
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.15s ease, background-color 0.2s ease;
+}
+
+.hz-docs-hub-card:hover {
+  border-color: var(--hz-link-blue);
+  background-color: var(--hz-bg-white);
+  transform: translateY(-2px);
+}
+
+.hz-docs-hub-num {
+  font-family: var(--hz-font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--hz-link-blue);
+}
+
+.hz-docs-hub-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--hz-navy);
+  margin: 0;
+}
+
+.hz-docs-hub-desc {
+  font-size: 0.9rem;
+  color: var(--hz-text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 680px) {
+  .hz-docs-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Isolated Tablet Responsiveness (up to 1024px) */
+@media (max-width: 1024px) {
+  .hz-docs-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .hz-docs-sidebar {
+    display: none;
+  }
+
+  .hz-docs-mobile-trigger {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .hz-docs-article {
+    padding: 28px 24px;
+    min-width: 0;
+  }
+}

@@ -18,7 +18,7 @@ This document extracts the production-ready HTML markup, CSS rules, JavaScript h
   - View All Services (`index.html#services`)
 - **Work:** `/#work`
 - **Article & Blogs:** `/blogs/`
-- **Contact:** `contactus.html`
+- **Products:** `products/index.html`
 - **Our Clients:** `clients.html`
 - **CTA Action Button:** "Get a Free Consultation" (`contactus.html`) — Desktop pill and mobile menu button
 
@@ -56,7 +56,7 @@ This document extracts the production-ready HTML markup, CSS rules, JavaScript h
       </div>
       <a href="/#work" class="nav-link-pill">Work</a>
       <a href="/blogs/" class="nav-link-pill">Article & Blogs</a>
-      <a href="contactus.html" class="nav-link-pill">Contact</a>
+      <a href="products/index.html" class="nav-link-pill">Products</a>
       <a href="clients.html" class="nav-link-pill">Our Clients</a>
       <a href="contactus.html" class="nav-cta-pill nav-cta-mobile">
         <span>Get a Free Consultation</span>
