@@ -555,7 +555,6 @@ body.hz-body {
   font-family: var(--hz-font-sans);
   color: var(--hz-text-primary);
   background-color: var(--hz-bg-white);
-  overflow-x: hidden;
 }
 
 /* Dedicated HORIZON Sub-Navigation */
@@ -1871,5 +1870,43 @@ body.hz-body {
   .hz-legal-shell > *,
   .hz-cl-card > * {
     min-width: 0;
+  }
+}
+
+/* Mobile Overflow Prevention & Sub-nav Fit (320px - 480px) */
+main,
+.hz-footer {
+  overflow-x: clip;
+}
+
+@media (max-width: 480px) {
+  .hz-subnav-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .hz-subnav-left {
+    gap: 10px;
+  }
+
+  .hz-back-link {
+    padding: 5px 8px;
+    font-size: 0.76rem;
+  }
+
+  .hz-subnav-brand {
+    min-width: 0;
+  }
+
+  .hz-subnav-brand-sub {
+    font-size: 0.68rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hz-mobile-wa {
+    right: 16px;
+    bottom: 16px;
   }
 }
