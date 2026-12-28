@@ -192,7 +192,10 @@
               <div class="hz-cl-section hz-cl-section-added">
                 <h2>Added (Live in <code>v1.0.0</code>)</h2>
                 <ul>
-                  <li><strong>Core School Management (<code>CORE_STUDENTS</code>):</strong> Complete student admission, profile management, class and section organization, and CSV/Excel import-export support.</li>
+                  <li><strong>Core School Management (<code>CORE_STUDENTS</code>):</strong> Complete student admission, profile management, class and section organization (Kids Care to Class 12), and CSV/Excel import-export support.</li>
+                  <li><strong>Filtered Student Excel Export:</strong> Export full or filtered student lists (by Class, Section, Gender, Category, Status, or keyword) to formatted <code>.xlsx</code> files from both the Students module and the Main Dashboard.</li>
+                  <li><strong>Clean Bulk Import:</strong> Standardized 11-column Excel import workflow with automatic normalization for dates, gender, phone numbers, and optional Admission No. auto-generation.</li>
+                  <li><strong>Offline Dashboard Analytics:</strong> Built-in visual charts for Fee Status (Paid / Due / Pending), Gender Breakdown (Boys vs. Girls), and Class-Wise Student Count, automatically scoped to the active academic session.</li>
                   <li><strong>Fee Management (<code>FEES</code>):</strong> Fee structure setup, monthly and custom fee collection, pending dues tracking, and printable fee receipts.</li>
                   <li><strong>Certificates (<code>CERTIFICATES</code>):</strong> Quick generation and printing of school certificates (Transfer Certificate, Bonafide, etc.).</li>
                   <li><strong>Exams &amp; Results (<code>EXAMS</code>):</strong> Exam setup, marks entry, and result and report card generation.</li>
@@ -207,6 +210,7 @@
                 <h2>Security &amp; Stability</h2>
                 <ul>
                   <li>Excluded all private licensing keys, local databases, and development backups from production builds.</li>
+                  <li>Hardware-bound <code>Ed25519</code> offline licensing, first-time Admin account onboarding, salted cryptographic password hashing, and automated rolling <code>.zip</code> local backups (latest 10).</li>
                   <li>Packaged all required nested runtime dependencies cleanly so Excel export (<code>exceljs</code>) and core modules run smoothly offline.</li>
                 </ul>
               </div>
