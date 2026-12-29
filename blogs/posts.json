@@ -1,5 +1,32 @@
 [
   {
+    "slug": "horizon-school-erp-kyon-behtar-hai",
+    "title": "HORIZON School ERP क्यों बेहतर है? बिहार के स्कूलों के लिए ऑफलाइन बनाम क्लाउड ERP",
+    "date": "2026-12-29",
+    "excerpt": "बिहारशरीफ, नालंदा और पटना के स्कूलों के लिए ऑफलाइन HORIZON School ERP (v1.0.0) बनाम क्लाउड ERP: डेटा कंट्रोल, स्पीड, .zip बैकअप और लोकल सपोर्ट की तुलना।",
+    "thumbnail": "../thumbnails/horizon-school-erp-kyon-behtar-hai.jpg",
+    "author": "Team VYOMARC Technologies",
+    "category": "Articles"
+  },
+  {
+    "slug": "horizon-school-erp-core-features",
+    "title": "HORIZON School ERP Core Features: Excel एक्सपोर्ट, ऑफलाइन चार्ट और .zip बैकअप",
+    "date": "2026-12-29",
+    "excerpt": "HORIZON School ERP (v1.0.0) के कोर फीचर्स: 11-कॉलम Excel इम्पोर्ट, फिल्टर्ड .xlsx एक्सपोर्ट, ऑफलाइन डैशबोर्ड चार्ट, रसीद, सर्टिफिकेट और .zip बैकअप।",
+    "thumbnail": "../horizon/images/horizon-excel-export.webp",
+    "author": "Team VYOMARC Technologies",
+    "category": "Articles"
+  },
+  {
+    "slug": "horizon-school-erp-kya-hai-modules",
+    "title": "HORIZON School ERP क्या है? बिहार के स्कूलों के लिए ऑफलाइन सॉफ्टवेयर और कोर मॉड्यूल्स",
+    "date": "2026-12-29",
+    "excerpt": "बिहारशरीफ, नालंदा और पटना के स्कूलों के लिए HORIZON ऑफलाइन School ERP (v1.0.0) की पूरी जानकारी: एडमिशन, फीस, रसीद, रिपोर्ट कार्ड, चार्ट और .zip बैकअप।",
+    "thumbnail": "../thumbnails/horizon-school-erp-kya-hai-modules.jpg",
+    "author": "Team VYOMARC Technologies",
+    "category": "Articles"
+  },
+  {
     "slug": "result-origin-public-school-case-study",
     "title": "Result Origin Public School Website Case Study – Website Design, Optimisation & Performance (Biharsharif) | VYOMARC Technologies",
     "date": "2026-12-13",
